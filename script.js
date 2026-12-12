@@ -36,6 +36,8 @@
       "careers.cta": "See open roles",
       "footer.line": "A Riyadh startup bridging mobile games and AI.",
       "footer.contact": "Write to us:", "footer.rights": "All rights reserved",
+      "footer.whatsapp": "Chat on WhatsApp", "footer.instagram": "Jinns Night on Instagram",
+      "footer.waText": "Hello, I'm coming from the Jinimon website and I'd like to ask you about ",
       "footer.jnPrivacy": "Jinns Night Privacy Policy",
       "menu.open": "Open menu", "menu.close": "Close menu", "lang.switch": "Switch language to Arabic",
     },
@@ -71,6 +73,8 @@
       "careers.cta": "اطّلع على الوظائف",
       "footer.line": "شركة ناشئة من الرياض تصل بين ألعاب الجوال والذكاء الاصطناعي.",
       "footer.contact": "راسلنا:", "footer.rights": "جميع الحقوق محفوظة",
+      "footer.whatsapp": "راسلنا على واتساب", "footer.instagram": "ليلة الجن على إنستغرام",
+      "footer.waText": "مرحبًا، أتواصل معكم من موقع جينيمون وأودّ أن أسألكم عن ",
       "footer.jnPrivacy": "سياسة الخصوصية للعبة ليلة الجن",
       "menu.open": "افتح القائمة", "menu.close": "أغلق القائمة", "lang.switch": "Switch language to English",
     },
@@ -89,6 +93,8 @@
     $$("[data-i18n-other]").forEach((el) => { const k = el.dataset.i18nOther; if (I18N[other][k]) { el.textContent = I18N[other][k]; el.lang = other; el.dir = other === "ar" ? "rtl" : "ltr"; } });
     $$(".lang__opt").forEach((o) => o.classList.toggle("is-active", o.dataset.lang === lang));
     $("#langToggle").setAttribute("aria-label", dict["lang.switch"]);
+    const wa = $("#whatsappLink");
+    if (wa) wa.href = "https://wa.me/971558083374?text=" + encodeURIComponent(dict["footer.waText"]);
     const menu = $("#menuToggle");
     menu.setAttribute("aria-label", menu.getAttribute("aria-expanded") === "true" ? dict["menu.close"] : dict["menu.open"]);
     document.title = lang === "ar" ? "جينيمون — ألعاب الجوال والذكاء الاصطناعي من الرياض" : "Jinimon — Mobile games and AI, from Riyadh";

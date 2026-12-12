@@ -236,3 +236,10 @@ h1, h2, h3 { margin: 0; font-family: var(--font-display); line-height: 1; }
 .legal a:not(.btn):hover { color: var(--ochre); }
 .legal__back { margin-top: 3.5rem; }
 .footer__links a { border-bottom: 2px solid var(--ochre); font-weight: 400; color: var(--ivory-2); }
+
+/* footer: WhatsApp chat button + Instagram */
+.footer__social { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1.25rem; }
+.footer__wa { display: inline-flex; align-items: center; gap: .5rem; padding: .55rem 1rem; border-radius: 999px; background: #25d366; color: #0a0a0a; font-weight: 600; text-decoration: none; }
+.footer__wa:hover { background: #1ebe5b; }
+.footer__wa:focus-visible, .footer__ig:focus-visible { outline: 2px solid var(--ochre); outline-offset: 3px; }
+.footer__ig { border-bottom: 2px solid var(--ochre); font-weight: 400; color: var(--ivory-2); }
